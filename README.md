@@ -1,5 +1,7 @@
 # Agent Orchestration System
 
+▶️ **[Watch the demo video on YouTube](https://youtu.be/il7Lkk9udYs)**
+
 A production-shaped multi-agent orchestration platform: a supervisor LLM decomposes a task into a
 dependency graph of subtasks, specialist agents execute them (in parallel where the graph allows),
 a cross-provider reviewer scores every output, and an escalation policy pauses the run — durably,
